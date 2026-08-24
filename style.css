@@ -1,0 +1,50 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.greetmsg {
+    height: 50px;
+    width: 100vw;
+    font-size: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: antiquewhite;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.color-boxes {
+    display: flex;
+    gap: 20px;
+    margin: 30px;
+}
+
+.box {
+    height: 60px;
+    width: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: aliceblue;
+    border: 1px solid black;
+}
+
+#search-input {
+    height: 40px;
+    width: 300px;
+    outline: none;
+    padding: 10px;
+}
+
+#btn {
+    height: 40px;
+    width: 50px;
+}
